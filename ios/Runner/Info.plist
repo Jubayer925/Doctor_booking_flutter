@@ -1,0 +1,178 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+<!--<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">-->
+<!--<plist version="1.0">-->
+<!--    <dict>-->
+<!--        &lt;!&ndash; Microphone Permission &ndash;&gt;-->
+<!--        <key>NSMicrophoneUsageDescription</key>-->
+<!--        <string>This app needs microphone access to record voice messages and audio notes for medical consultations</string>-->
+<!--        -->
+<!--        &lt;!&ndash; Photo Library Permissions &ndash;&gt;-->
+<!--        <key>NSPhotoLibraryAddUsageDescription</key>-->
+<!--        <string>This app needs photo library access to save medical images and documents</string>-->
+<!--        <key>NSPhotoLibraryUsageDescription</key>-->
+<!--        <string>This app needs photo library access to access medical images and documents</string>-->
+
+<!--        &lt;!&ndash; Camera Permission &ndash;&gt;-->
+<!--        <key>NSCameraUsageDescription</key>-->
+<!--        <string>This app needs camera access to take photos for medical documentation</string>-->
+
+<!--        &lt;!&ndash; Basic App Info &ndash;&gt;-->
+<!--        <key>CFBundleDevelopmentRegion</key>-->
+<!--        <string>$(DEVELOPMENT_LANGUAGE)</string>-->
+<!--        <key>CFBundleDisplayName</key>-->
+<!--        <string>Medical Client</string>-->
+<!--        <key>CFBundleExecutable</key>-->
+<!--        <string>$(EXECUTABLE_NAME)</string>-->
+<!--        <key>CFBundleIdentifier</key>-->
+<!--        <string>com.example.medicalClient</string>-->
+<!--        <key>CFBundleInfoDictionaryVersion</key>-->
+<!--        <string>6.0</string>-->
+<!--        <key>CFBundleName</key>-->
+<!--        <string>Medical Client</string>-->
+<!--        <key>CFBundlePackageType</key>-->
+<!--        <string>APPL</string>-->
+<!--        <key>CFBundleShortVersionString</key>-->
+<!--        <string>$(FLUTTER_BUILD_NAME)</string>-->
+<!--        <key>CFBundleSignature</key>-->
+<!--        <string>????</string>-->
+<!--        <key>CFBundleVersion</key>-->
+<!--        <string>$(FLUTTER_BUILD_NUMBER)</string>-->
+<!--        <key>LSRequiresIPhoneOS</key>-->
+<!--        <true/>-->
+
+<!--        &lt;!&ndash; UI Configuration &ndash;&gt;-->
+<!--        <key>UILaunchStoryboardName</key>-->
+<!--        <string>LaunchScreen</string>-->
+<!--        <key>UIMainStoryboardFile</key>-->
+<!--        <string>Main</string>-->
+<!--        <key>UISupportedInterfaceOrientations</key>-->
+<!--        <array>-->
+<!--            <string>UIInterfaceOrientationPortrait</string>-->
+<!--            <string>UIInterfaceOrientationLandscapeLeft</string>-->
+<!--            <string>UIInterfaceOrientationLandscapeRight</string>-->
+<!--        </array>-->
+<!--        <key>UISupportedInterfaceOrientations~ipad</key>-->
+<!--        <array>-->
+<!--            <string>UIInterfaceOrientationPortrait</string>-->
+<!--            <string>UIInterfaceOrientationPortraitUpsideDown</string>-->
+<!--            <string>UIInterfaceOrientationLandscapeLeft</string>-->
+<!--            <string>UIInterfaceOrientationLandscapeRight</string>-->
+<!--        </array>-->
+
+<!--        &lt;!&ndash; Performance &ndash;&gt;-->
+<!--        <key>CADisableMinimumFrameDurationOnPhone</key>-->
+<!--        <true/>-->
+<!--        <key>UIApplicationSupportsIndirectInputEvents</key>-->
+<!--        <true/>-->
+
+<!--        &lt;!&ndash; Background Audio &ndash;&gt;-->
+<!--        <key>UIBackgroundModes</key>-->
+<!--        <array>-->
+<!--            <string>audio</string>-->
+<!--        </array>-->
+<!--    </dict>-->
+<!--</plist>-->
+
+
+
+
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <!-- Microphone Permission -->
+        <key>NSMicrophoneUsageDescription</key>
+        <string>This app needs microphone access to record voice messages and audio notes for medical consultations</string>
+
+        <!-- Photo Library Permissions -->
+        <key>NSPhotoLibraryAddUsageDescription</key>
+        <string>This app needs photo library access to save medical images and documents</string>
+        <key>NSPhotoLibraryUsageDescription</key>
+        <string>This app needs photo library access to access medical images and documents</string>
+
+        <!-- Camera Permission -->
+        <key>NSCameraUsageDescription</key>
+        <string>This app needs camera access to take photos for medical documentation</string>
+
+        <!-- Audio Session Category (Important for recording) -->
+        <key>UIBackgroundModes</key>
+        <array>
+            <string>audio</string>
+        </array>
+
+        <!-- Required for audio recording in iOS -->
+        <key>NSAppleMusicUsageDescription</key>
+        <string>This app needs audio access for recording and playing voice messages</string>
+
+        <!-- Audio session configuration -->
+        <key>AVFoundationAudioSessionCategory</key>
+        <string>AVAudioSessionCategoryPlayAndRecord</string>
+
+        <!-- Allow audio recording when app is in background -->
+        <key>AVFoundationAudioSessionCategoryOptions</key>
+        <integer>109</integer> <!-- AVAudioSessionCategoryOptionDefaultToSpeaker + AVAudioSessionCategoryOptionAllowBluetooth + AVAudioSessionCategoryOptionAllowBluetoothA2DP -->
+
+        <!-- Basic App Info -->
+        <key>CFBundleDevelopmentRegion</key>
+        <string>$(DEVELOPMENT_LANGUAGE)</string>
+        <key>CFBundleDisplayName</key>
+        <string>Medical Client</string>
+        <key>CFBundleExecutable</key>
+        <string>$(EXECUTABLE_NAME)</string>
+        <key>CFBundleIdentifier</key>
+        <string>com.example.medicalClient</string>
+        <key>CFBundleInfoDictionaryVersion</key>
+        <string>6.0</string>
+        <key>CFBundleName</key>
+        <string>Medical Client</string>
+        <key>CFBundlePackageType</key>
+        <string>APPL</string>
+        <key>CFBundleShortVersionString</key>
+        <string>$(FLUTTER_BUILD_NAME)</string>
+        <key>CFBundleSignature</key>
+        <string>????</string>
+        <key>CFBundleVersion</key>
+        <string>$(FLUTTER_BUILD_NUMBER)</string>
+        <key>LSRequiresIPhoneOS</key>
+        <true/>
+
+        <!-- UI Configuration -->
+        <key>UILaunchStoryboardName</key>
+        <string>LaunchScreen</string>
+        <key>UIMainStoryboardFile</key>
+        <string>Main</string>
+        <key>UISupportedInterfaceOrientations</key>
+        <array>
+            <string>UIInterfaceOrientationPortrait</string>
+            <string>UIInterfaceOrientationLandscapeLeft</string>
+            <string>UIInterfaceOrientationLandscapeRight</string>
+        </array>
+        <key>UISupportedInterfaceOrientations~ipad</key>
+        <array>
+            <string>UIInterfaceOrientationPortrait</string>
+            <string>UIInterfaceOrientationPortraitUpsideDown</string>
+            <string>UIInterfaceOrientationLandscapeLeft</string>
+            <string>UIInterfaceOrientationLandscapeRight</string>
+        </array>
+
+        <!-- Performance -->
+        <key>CADisableMinimumFrameDurationOnPhone</key>
+        <true/>
+        <key>UIApplicationSupportsIndirectInputEvents</key>
+        <true/>
+
+        <!-- Privacy - Required for iOS 14+ -->
+        <key>NSLocalNetworkUsageDescription</key>
+        <string>This app needs local network access for connecting to medical devices</string>
+
+        <!-- Bluetooth permissions (if needed) -->
+        <key>NSBluetoothAlwaysUsageDescription</key>
+        <string>This app may use Bluetooth for connecting to medical devices</string>
+        <key>NSBluetoothPeripheralUsageDescription</key>
+        <string>This app may use Bluetooth for connecting to medical devices</string>
+    </dict>
+</plist>

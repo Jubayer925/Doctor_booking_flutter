@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025607307121",
+    "project_id": "doutorfacilapp",
+    "storage_bucket": "doutorfacilapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025607307121:android:d4272b424355183d3830d0",
+        "android_client_info": {
+          "package_name": "com.example.medical_client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS238PV1sYgYef0PycTPtK4g63CKC2pyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
